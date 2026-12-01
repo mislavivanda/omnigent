@@ -1,0 +1,49 @@
+tests/server/test_managed_hosts.py
+  s_cf5777660b15f7::t_59c782e48b41e2 418-419,432,448,456-457,468
+deploy/daytona/README.md
+  s_d97ed78b8993ed::t_2b9d2030b21469 162-164
+  s_cf5777660b15f7::t_e5a84166fa6a6d 158,161,166-170,201-202,283-289
+  s_78871fce37bb6c::t_fb2d13473b7899 165
+tests/server/helpers.py
+  s_cf5777660b15f7::t_59c782e48b41e2 260,451,460
+omnigent/onboarding/sandboxes/daytona.py
+  s_cf5777660b15f7::t_727ebff3508ceb 30-31,33-37,256,288-292,300,433
+omnigent/server/managed_hosts.py
+  s_cf5777660b15f7::t_8876c055695489 99
+  s_cf5777660b15f7::t_727ebff3508ceb 1952,1964,2387,2409-2410,2425
+tests/onboarding/sandboxes/test_daytona.py
+  s_cf5777660b15f7::t_6b69c3cd7b5517 583-584
+  s_cf5777660b15f7::t_44bf4696dbf296 296,306,497,577-582
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b97184634f0522bbfaaee9f26a5f095242af9b54",
+  "prompts": {},
+  "sessions": {
+    "s_78871fce37bb6c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dcdcbfd73ffezdydXaDf3wU2zn",
+        "model": "gpt-6-luna-fast"
+      },
+      "human_author": null
+    },
+    "s_cf5777660b15f7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dce8f01caffeCJBrEaT8uvWxkk",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    },
+    "s_d97ed78b8993ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dcdcbfd73ffezdydXaDf3wU2zn",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
