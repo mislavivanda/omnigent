@@ -1,0 +1,21 @@
+tests/server/test_managed_hosts.py
+  s_e417a6c4a2f4d7::t_1e8347a85ee4c9 1915-1918
+omnigent/server/managed_hosts.py
+  s_e417a6c4a2f4d7::t_63a187d6b2d2c8 3417
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c463f1f5f486c69c36814d56c4f9f4a814b0f554",
+  "prompts": {},
+  "sessions": {
+    "s_e417a6c4a2f4d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dcd72e307ffen93KQIkLEHPPZC",
+        "model": "unknown"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
