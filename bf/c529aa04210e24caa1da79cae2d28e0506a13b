@@ -1,0 +1,19 @@
+omnigent/server/managed_hosts.py
+  s_b26f4953fadb56::t_53c2a4a8f66c95 320-324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bfc529aa04210e24caa1da79cae2d28e0506a13b",
+  "prompts": {},
+  "sessions": {
+    "s_b26f4953fadb56": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dcdbd8da4ffe3Dq3S6q88GmN57",
+        "model": "gpt-6-luna-fast"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
