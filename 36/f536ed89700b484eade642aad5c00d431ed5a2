@@ -1,0 +1,36 @@
+omnigent/server/managed_hosts.py
+  s_b26f4953fadb56::t_53c2a4a8f66c95 320-324
+omnigent/onboarding/sandboxes/daytona.py
+  s_f199cb701db403::t_91502d51fda76c 23-25
+omnigent/cli_sandbox.py
+  s_f199cb701db403::t_c345c42d46e4c3 178
+deploy/daytona/README.md
+  s_f199cb701db403::t_6235a2e1ff7998 326-328
+  s_f199cb701db403::t_7700f07a66671b 107-109
+tests/server/test_managed_hosts.py
+  s_f199cb701db403::t_e8590e4347a633 419-420
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "36f536ed89700b484eade642aad5c00d431ed5a2",
+  "prompts": {},
+  "sessions": {
+    "s_b26f4953fadb56": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dcdbd8da4ffe3Dq3S6q88GmN57",
+        "model": "gpt-6-luna-fast"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    },
+    "s_f199cb701db403": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_e0bf33463ffejpJJI0CUCtIRyM",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
