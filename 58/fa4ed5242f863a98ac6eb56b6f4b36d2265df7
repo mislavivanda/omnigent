@@ -1,0 +1,24 @@
+deploy/daytona/README.md
+  s_f199cb701db403::t_f575e767c3f202 164-169
+  s_f199cb701db403::t_693dc0d9e84f41 286-289
+deploy/e2b/README.md
+  s_f199cb701db403::t_6da496f150b3ff 228-231
+deploy/README.md
+  s_f199cb701db403::t_9ff33dbc0e2144 520-521
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "58fa4ed5242f863a98ac6eb56b6f4b36d2265df7",
+  "prompts": {},
+  "sessions": {
+    "s_f199cb701db403": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_e0bf33463ffejpJJI0CUCtIRyM",
+        "model": "unknown"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
