@@ -1,0 +1,27 @@
+deploy/islo/README.md
+  s_e417a6c4a2f4d7::t_614fe662ade803 23-26
+  s_e417a6c4a2f4d7::t_5f3ec679e92f31 299-301
+deploy/README.md
+  s_e417a6c4a2f4d7::t_da788d68b11856 520
+deploy/daytona/README.md
+  s_e417a6c4a2f4d7::t_7f0bf46046d663 169,174
+  s_e417a6c4a2f4d7::t_e61ab9358a8d53 170-173
+  s_e417a6c4a2f4d7::t_623768a1160b3f 228-230
+  s_e417a6c4a2f4d7::t_3cbb756c3ffd60 231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cc53ab5c8c729ba30c51c39794279685ecf164c6",
+  "prompts": {},
+  "sessions": {
+    "s_e417a6c4a2f4d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dcd72e307ffen93KQIkLEHPPZC",
+        "model": "unknown"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
