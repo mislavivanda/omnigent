@@ -1,0 +1,31 @@
+deploy/daytona/README.md
+  s_e417a6c4a2f4d7::t_bd445a1f30d50a 45-48
+  s_e417a6c4a2f4d7::t_7f79b2bb37bb9b 93,96-98
+  s_e417a6c4a2f4d7::t_05ad806271914f 44
+  s_e417a6c4a2f4d7::t_4d0fb0b16ec276 219-222
+omnigent/cli_sandbox.py
+  s_e417a6c4a2f4d7::t_2aa44dbd321537 180-182
+deploy/docker/README.md
+  s_e417a6c4a2f4d7::t_67dbe223c33a6f 552-554,561-562
+deploy/tailscale/README.md
+  s_e417a6c4a2f4d7::t_afcf68fed6aece 117-119
+deploy/README.md
+  s_e417a6c4a2f4d7::t_5160f448b42f59 79-80
+  s_e417a6c4a2f4d7::t_6b49fcea92ef1a 373-374
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "75901036e321f096293998f577f834dc3856595d",
+  "prompts": {},
+  "sessions": {
+    "s_e417a6c4a2f4d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dcd72e307ffen93KQIkLEHPPZC",
+        "model": "unknown"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
