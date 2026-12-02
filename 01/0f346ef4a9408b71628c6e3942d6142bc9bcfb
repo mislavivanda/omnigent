@@ -1,0 +1,19 @@
+deploy/daytona/README.md
+  s_e417a6c4a2f4d7::t_d013aa62785776 167-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "010f346ef4a9408b71628c6e3942d6142bc9bcfb",
+  "prompts": {},
+  "sessions": {
+    "s_e417a6c4a2f4d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dcd72e307ffen93KQIkLEHPPZC",
+        "model": "unknown"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
