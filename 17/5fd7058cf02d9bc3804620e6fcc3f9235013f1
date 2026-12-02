@@ -1,0 +1,68 @@
+tests/onboarding/sandboxes/test_daytona.py
+  s_e417a6c4a2f4d7::t_c7a444d68eb402 482-490,492-493
+  s_5dd0886748a852::t_44381c5177f345 517
+  s_e417a6c4a2f4d7::t_f06bf7917540dd 470,474
+  s_e417a6c4a2f4d7::t_afa82e14539073 309,322,343,348,356,365,622-710
+  s_e417a6c4a2f4d7::t_80955f9b12091c 307-308
+  s_e417a6c4a2f4d7::t_0d43d31d4ce074 310-312,319-321
+  s_e417a6c4a2f4d7::t_e8b31ccdda0a84 323-325,340-342
+  s_e417a6c4a2f4d7::t_6aeb3aff536455 344-347
+  s_e417a6c4a2f4d7::t_b9bb5ca98d33c5 349-351,353-355
+  s_e417a6c4a2f4d7::t_d57fc1097f3ceb 357-359,362-364
+  s_e417a6c4a2f4d7::t_d8099541e25f2d 366-368
+omnigent/onboarding/sandboxes/daytona.py
+  s_e417a6c4a2f4d7::t_504bb5eb7c2d8f 477-485,488-490,492-493,495,504,506-511,513-516,518-519
+  s_e417a6c4a2f4d7::t_2b8870b7b90203 153-158
+  s_e417a6c4a2f4d7::t_fede55ee923ca6 410-411
+  s_e417a6c4a2f4d7::t_3690ee78d81df1 486-487
+  s_e417a6c4a2f4d7::t_6286984eca916a 428-439,442
+  s_e417a6c4a2f4d7::t_3f4395661885e4 444-445
+  s_e417a6c4a2f4d7::t_5689e71906f9bc 491,496-503,505,512,517
+  s_e417a6c4a2f4d7::t_524e041edcf096 263
+  s_e417a6c4a2f4d7::t_f18fff2003ede8 47
+  s_e417a6c4a2f4d7::t_8f102cb984219c 494
+  s_e417a6c4a2f4d7::t_68a2d651fd810b 307
+  s_e417a6c4a2f4d7::t_e2c8b7895e124d 440-441,446-458,460-464
+  s_e417a6c4a2f4d7::t_c1a5fcd87608f6 114-116,295-299
+tests/server/test_managed_hosts.py
+  s_e417a6c4a2f4d7::t_96964d91af84e1 454-455
+  s_e417a6c4a2f4d7::t_5187d9c78976cc 481,1941-1953
+  s_e417a6c4a2f4d7::t_3872d860e392db 478-480
+  s_e417a6c4a2f4d7::t_e5286e226ff240 482-484
+tests/server/helpers.py
+  s_e417a6c4a2f4d7::t_b0e37dcdd8bd96 450,459
+omnigent/server/managed_hosts.py
+  s_e417a6c4a2f4d7::t_354afc9142fb1b 90-92
+  s_e417a6c4a2f4d7::t_8ed690a90c59cf 2019,2022-2032,2042
+  s_e417a6c4a2f4d7::t_165becab869a48 2487-2489,2504
+  s_5dd0886748a852::t_05dbf3b58cf782 2465
+deploy/daytona/README.md
+  s_e417a6c4a2f4d7::t_80d5d8bae06d7f 181-182,190,195-197
+  s_e417a6c4a2f4d7::t_9e1469731578ca 176-180,183-189,191-194,198-200
+  s_e417a6c4a2f4d7::t_700c29daffeb4e 336-337
+  s_e417a6c4a2f4d7::t_c8861842b964d1 351-353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "175fd7058cf02d9bc3804620e6fcc3f9235013f1",
+  "prompts": {},
+  "sessions": {
+    "s_5dd0886748a852": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dcd72e307ffen93KQIkLEHPPZC",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    },
+    "s_e417a6c4a2f4d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dcd72e307ffen93KQIkLEHPPZC",
+        "model": "unknown"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
