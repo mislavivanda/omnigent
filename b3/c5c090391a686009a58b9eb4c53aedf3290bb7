@@ -1,0 +1,61 @@
+omnigent/server/managed_hosts.py
+  s_e417a6c4a2f4d7::t_f042b27ddef28d 2469
+  s_e417a6c4a2f4d7::t_6d326a2e502ba2 2489-2490
+  s_e417a6c4a2f4d7::t_4fd1afa434941c 2018-2024,2026,2029-2037
+  s_e417a6c4a2f4d7::t_75b425464c04fb 2044,2507
+  s_e417a6c4a2f4d7::t_40b95fa8fd4280 2025
+  s_e417a6c4a2f4d7::t_04e67ac0dc420c 96-97
+tests/server/helpers.py
+  s_e417a6c4a2f4d7::t_cd985e5279cf27 450,459
+  s_e417a6c4a2f4d7::t_0c0a520ae7ab22 259
+deploy/islo/README.md
+  s_e417a6c4a2f4d7::t_5c421521abbc2c 499-500
+tests/onboarding/sandboxes/test_daytona.py
+  s_e417a6c4a2f4d7::t_c722002abb5707 1054,1058
+  s_e417a6c4a2f4d7::t_4e6dfcefaf5f90 1073-1074,1081-1107
+  s_5dd0886748a852::t_c7c8a9dd258297 280-285
+  s_e417a6c4a2f4d7::t_4c0acc4f98625a 237-239
+  s_e417a6c4a2f4d7::t_84ee329f54ad65 1108-1109
+deploy/daytona/README.md
+  s_e417a6c4a2f4d7::t_69cd1c29c97ceb 168,177,182-183
+  s_e417a6c4a2f4d7::t_cbd291357da749 333-334
+  s_e417a6c4a2f4d7::t_3228215a741821 184-185
+  s_e417a6c4a2f4d7::t_e1eb8ee8999a61 157
+  s_e417a6c4a2f4d7::t_8e65acf138bd2b 169-171,174-176
+  s_e417a6c4a2f4d7::t_c601b572141a16 172-173
+omnigent/onboarding/sandboxes/daytona.py
+  s_5dd0886748a852::t_da3f7b2c73c59c 256
+  s_e417a6c4a2f4d7::t_e505e225d7226a 407-408
+  s_e417a6c4a2f4d7::t_e9348eefcda560 610,612,614-619,622,629-640,651-653
+  s_5dd0886748a852::t_cfec64a64dad83 430-433
+  s_e417a6c4a2f4d7::t_f1f08617a202ac 283-287
+  s_e417a6c4a2f4d7::t_2cd465e77c856c 118-120
+  s_e417a6c4a2f4d7::t_1f15e9bb2227be 26-32,300
+tests/server/test_managed_hosts.py
+  s_5dd0886748a852::t_1ed053c8781220 468-489
+  s_e417a6c4a2f4d7::t_510a54d3c8b2db 431,448
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b3c5c090391a686009a58b9eb4c53aedf3290bb7",
+  "prompts": {},
+  "sessions": {
+    "s_5dd0886748a852": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dcd72e307ffen93KQIkLEHPPZC",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    },
+    "s_e417a6c4a2f4d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dcd72e307ffen93KQIkLEHPPZC",
+        "model": "unknown"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
