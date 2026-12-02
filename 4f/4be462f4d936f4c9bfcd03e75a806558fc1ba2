@@ -1,0 +1,37 @@
+deploy/islo/README.md
+  s_e417a6c4a2f4d7::t_614fe662ade803 23-26
+  s_e417a6c4a2f4d7::t_5f3ec679e92f31 299-301
+deploy/README.md
+  s_e417a6c4a2f4d7::t_da788d68b11856 520
+deploy/daytona/README.md
+  s_e417a6c4a2f4d7::t_7f0bf46046d663 173,178
+  s_e417a6c4a2f4d7::t_e61ab9358a8d53 174-177
+  s_e417a6c4a2f4d7::t_623768a1160b3f 232-234
+  s_e417a6c4a2f4d7::t_3cbb756c3ffd60 235
+  s_e417a6c4a2f4d7::t_d013aa62785776 167-171
+omnigent/onboarding/sandboxes/daytona.py
+  s_e417a6c4a2f4d7::t_2f3b5361edf53e 103-113
+  s_e417a6c4a2f4d7::t_4167fd3aed97d2 450-452
+  s_e417a6c4a2f4d7::t_9691a01700b31b 331-333
+  s_e417a6c4a2f4d7::t_72804d0f75c892 464-465
+  s_e417a6c4a2f4d7::t_30ef0f7f83391d 166-191
+  s_e417a6c4a2f4d7::t_e5c19ba051525d 38-40
+tests/onboarding/sandboxes/test_daytona.py
+  s_e417a6c4a2f4d7::t_eeedcc19e3dd44 578-581,586-608
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4f4be462f4d936f4c9bfcd03e75a806558fc1ba2",
+  "prompts": {},
+  "sessions": {
+    "s_e417a6c4a2f4d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dcd72e307ffen93KQIkLEHPPZC",
+        "model": "unknown"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
