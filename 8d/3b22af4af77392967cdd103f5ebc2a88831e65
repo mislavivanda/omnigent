@@ -1,0 +1,25 @@
+tests/onboarding/sandboxes/test_daytona.py
+  s_e417a6c4a2f4d7::t_d22b70adb994cd 583
+deploy/daytona/README.md
+  s_e417a6c4a2f4d7::t_52338369e61539 365
+  s_e417a6c4a2f4d7::t_19d35911101e73 170-172
+omnigent/onboarding/sandboxes/daytona.py
+  s_e417a6c4a2f4d7::t_b28aab0006a97d 174-176,183,454-455,466,468,481
+  s_e417a6c4a2f4d7::t_86b3ffaef639b6 97-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8d3b22af4af77392967cdd103f5ebc2a88831e65",
+  "prompts": {},
+  "sessions": {
+    "s_e417a6c4a2f4d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dcd72e307ffen93KQIkLEHPPZC",
+        "model": "unknown"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
