@@ -1,0 +1,28 @@
+omnigent/onboarding/sandboxes/daytona.py
+  s_e417a6c4a2f4d7::t_58165e9282495c 138-140,220-223,508,547
+  s_e417a6c4a2f4d7::t_8c4b11be389f79 49,226-228,231-233,235-236,601
+  s_e417a6c4a2f4d7::t_61434fdb50c657 578-600,602-620
+  s_e417a6c4a2f4d7::t_11e5e8c5ae69cd 229-230,234
+  s_e417a6c4a2f4d7::t_7e68667ad78641 224-225
+deploy/daytona/README.md
+  s_e417a6c4a2f4d7::t_27dc6cbf50c1ad 221-223
+tests/onboarding/sandboxes/test_daytona.py
+  s_e417a6c4a2f4d7::t_347825774152bf 711-718,724,726,728-732,736
+  s_e417a6c4a2f4d7::t_1dde4613aeb573 361-414,434,444,465,677-710,719-723,725,727,733-735,737-756
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d7eb5bb9231692d4d0b2281a70a21b29dd7b46fb",
+  "prompts": {},
+  "sessions": {
+    "s_e417a6c4a2f4d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dcd72e307ffen93KQIkLEHPPZC",
+        "model": "unknown"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
