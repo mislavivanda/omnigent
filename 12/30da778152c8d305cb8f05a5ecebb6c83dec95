@@ -1,0 +1,19 @@
+deploy/daytona/README.md
+  s_b65fd01d1289fd::t_d4e4e023fa0f7d 77-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1230da778152c8d305cb8f05a5ecebb6c83dec95",
+  "prompts": {},
+  "sessions": {
+    "s_b65fd01d1289fd": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d80a4f240ffeI52AqNnGoCtQaW",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
